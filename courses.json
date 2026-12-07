@@ -1,0 +1,95 @@
+{
+  "siteUrl": "https://www.overachievercentral.com",
+  "provider": {
+    "name": "Overachiever Central",
+    "url": "https://www.overachievercentral.com"
+  },
+  "currency": "USD",
+  "courses": [
+    {
+      "slug": "m2-mindset-momentum-kit",
+      "title": "M²: Mindset + Momentum Kit",
+      "description": "Three powerful on-demand segments plus three tools to use immediately, saving you time and extra effort.",
+      "tag": "Starter kit",
+      "duration": "On demand",
+      "lessons": "3 videos + 3 tools",
+      "price": 47,
+      "compareAt": null,
+      "image": "https://files.leadconnectorhq.com/file/6ae77ee6736386d0dcc21a62/m2-img.png",
+      "imageAlt": "",
+      "url": "/courses/m2-mindset-momentum-kit",
+      "featured": true
+    },
+    {
+      "slug": "79-high-octane",
+      "title": "79 High Octane Ways to Grow Your Client Base",
+      "description": "Dana breaks down 79 specific, proven ways to identify and attract real estate clients.",
+      "tag": "3-part series",
+      "duration": "About 1 hour",
+      "workload": "PT1H",
+      "lessons": "3 video lessons",
+      "price": 100,
+      "compareAt": null,
+      "image": "https://files.leadconnectorhq.com/file/6ae8a03f736386d0dce02544/79-thumbnail-main-2x.jpg",
+      "imageAlt": "",
+      "url": "/courses/79-high-octane",
+      "featured": true
+    },
+    {
+      "slug": "swat-125",
+      "title": "SWAT 125: The Guide to Finding Motivated Clients",
+      "description": "The structure behind a high-conversion online event that brings in calls, DMs, texts, and new people.",
+      "tag": "Single video",
+      "duration": "On demand",
+      "lessons": "1 video lesson",
+      "price": 100,
+      "compareAt": null,
+      "image": "https://files.leadconnectorhq.com/file/6ae89f2ff89091cce64b25a7/swat125-thumbnail.png",
+      "imageAlt": "",
+      "url": "/courses/swat-125",
+      "featured": true
+    },
+    {
+      "slug": "attracting-homeowner-clients",
+      "title": "Attracting Homeowner Clients",
+      "description": "Proven, low-cost strategies for attracting homeowners and future sellers in any market.",
+      "tag": "Single video",
+      "duration": "On demand",
+      "lessons": "1 video lesson",
+      "price": 100,
+      "compareAt": null,
+      "image": "https://files.leadconnectorhq.com/file/6ae8a915ce53a65ab20ee4ba/homeowner-thumbnail-2x.jpg",
+      "imageAlt": "",
+      "url": "/courses/attracting-homeowner-clients",
+      "featured": false
+    },
+    {
+      "slug": "win-win-negotiations",
+      "title": "Win-Win Negotiations",
+      "description": "Negotiate with confidence and reach agreements that work for your clients and the other side.",
+      "tag": "Single video",
+      "duration": "On demand",
+      "lessons": "1 video lesson",
+      "price": 100,
+      "compareAt": null,
+      "image": "https://files.leadconnectorhq.com/file/6b16bc87671301f3094888b4/win-win-thumbnail-2x.jpg",
+      "imageAlt": "",
+      "url": "/courses/win-win-negotiations",
+      "featured": false
+    },
+    {
+      "slug": "winning-multiple-offers",
+      "title": "Winning Multiple Offers",
+      "description": "One of Dana’s signature favorites: 16+ strategic ways to strengthen your buyer’s position when offers stack up.",
+      "tag": "Single video",
+      "duration": "On demand",
+      "lessons": "1 video lesson",
+      "price": 100,
+      "compareAt": null,
+      "image": "https://assetsdrm.clientclub.net/images/courses/gcs_revex-membership-production/memberships/IkYxgYQbaduMxm6Y8bxM/courses/winning-offers-thumbnail-2x-e4s7.jpg?fmt=webp&rsz=fill",
+      "imageAlt": "",
+      "url": "/courses/winning-multiple-offers",
+      "featured": false
+    }
+  ]
+}
