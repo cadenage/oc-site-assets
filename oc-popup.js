@@ -10,7 +10,7 @@
  *     ocPopups.push({
  *       opener: '.js-wwd-open',             // your buttons/links (CSS selector)
  *       openerText: 'Contact Us',           // optional: also GHL nav links with this exact text
- *       trigger: '#button-lo8zDgtLSg',      // hidden GHL button with action "Open Popup"
+ *       trigger: '.oc-trigger-wwd',         // class you added to the hidden GHL "Open Popup" button
  *       toast: {                            // optional: omit to keep GHL's thank-you screen
  *         title: 'Thanks — we’ve got it.',
  *         body: 'Dana’s team will reach out by email or phone to find the right fit.'
@@ -18,12 +18,24 @@
  *     });
  *   </script>
  *
- * In GHL, set each popup's "Show popup on" to None so only these buttons open it.
+ * In GHL, for each popup:
+ *   - add a Button element with action "Open Popup", hide it on all devices, and give it
+ *     a class (e.g. oc-trigger-wwd). Use the class, not GHL's #button-… id: the id is
+ *     different on every page and changes if the button is re-added.
+ *   - set the popup's "Show popup on" to None so only these buttons open it.
  */
 (function () {
   'use strict';
 
   var TOAST_TIME = 8000; // ms; paused while the toast is hovered or focused
+
+  // Return focus to the opener, but ask first: oc-header.js cancels this event when
+  // the opener is inside the closed mobile menu, and focuses the menu toggle instead.
+  function returnFocus(opener) {
+    if (!opener || !opener.isConnected) return;
+    var allowed = opener.dispatchEvent(new CustomEvent('oc:returnfocus', { bubbles: true, cancelable: true }));
+    if (allowed) opener.focus();
+  }
   var FOCUSABLE = 'a[href], button:not([disabled]), input:not([type="hidden"]):not([disabled]), ' +
     'select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
   var configs = [];
@@ -59,7 +71,7 @@
       clearTimeout(timer);
       var hadFocus = toast.contains(document.activeElement);
       toast.remove();
-      if (hadFocus && opener) opener.focus();
+      if (hadFocus) returnFocus(opener);
     }
     function start() {
       clearTimeout(timer);
@@ -109,7 +121,7 @@
       if (popup.isConnected && popup.classList.contains('show')) return;
       hideWatcher.disconnect();
       if (formWatcher) formWatcher.disconnect();
-      if (opener && opener.isConnected) opener.focus();
+      returnFocus(opener);
     });
     hideWatcher.observe(document.body, { attributes: true, attributeFilter: ['class'], childList: true, subtree: true });
 
