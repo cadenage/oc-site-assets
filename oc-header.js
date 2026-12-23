@@ -1,34 +1,3 @@
-/*!
- * Overachiever Central — site header: cart count + mobile menu (+ footer year).
- *
- * Markup hooks (classes only; no ids from GHL):
- *
- *   Cart link
- *     <a class="js-cart-link" href="/cart">
- *       <i class="fa-regular fa-cart-shopping js-cart-icon" aria-hidden="true"></i>
- *       <span class="header__cart-count js-cart-count" aria-hidden="true" hidden></span>
- *       <span class="sr-only js-cart-label">Shopping cart</span>
- *     </a>
- *     - The icon switches fa-regular → fa-solid when the cart has items.
- *     - The badge shows the item count (99+ above 99) and is [hidden] when empty.
- *     - The screen-reader label reads "Shopping cart, 2 items".
- *     - The link gets [data-cart-full] when the cart has items (styling hook).
- *     GHL keeps the cart in localStorage under "cart_details_<websiteId>". That's
- *     undocumented: if GHL changes it, the link still works and simply looks empty.
- *
- *   Mobile menu
- *     <button class="js-menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">…</button>
- *     <nav id="site-menu">…</nav>
- *     - The toggle must be display:none at sizes where the menu isn't collapsed:
- *       that's how the script knows it's in mobile mode (no breakpoint in JS).
- *     - Open: aria-expanded="true", <header> gets .is-menu-open, <html> gets
- *       .oc-menu-open (e.g. to lock page scroll). Everything outside the <header>
- *       is made inert, so Tab only reaches what's visible in the header and menu.
- *     - Closed (mobile): the menu is inert, so its links can't take focus even
- *       while it animates out.
- *     - Esc closes and returns focus to the toggle. Choosing a menu item closes it.
- *       Resizing up to desktop closes it.
- */
 (function () {
   'use strict';
 

@@ -1,22 +1,3 @@
-/*!
- * Overachiever Central — course cards
- * Renders course cards from courses.json into any element with [data-courses].
- *
- * Container (GHL Custom Code element):
- *   <div class="course-grid" data-courses="featured" aria-live="polite">
- *     <noscript><a href="/courses">See all courses</a></noscript>
- *   </div>
- *
- * Attributes:
- *   data-courses="featured" | "all"   which courses to show (required)
- *   data-eager="3"                    first N images load eagerly (default 0 = all lazy)
- *   data-schema="true"                add Course list JSON-LD (Courses page only)
- *   data-src="…/courses.json"         override the data URL (e.g. local preview)
- *   data-fallback-href="/courses"     link shown if the data can't load
- *
- * GHL injects tracking code after the page has loaded, so this runs immediately
- * when the document is already parsed instead of waiting for DOMContentLoaded.
- */
 (() => {
   const DEFAULT_SRC = 'https://cdn.jsdelivr.net/gh/cadenage/oc-site-assets@main/courses.json';
 

@@ -1,29 +1,3 @@
-/*!
- * oc-popup.js: open GHL popups from custom-HTML buttons, make them keyboard
- * accessible, and (optionally) replace GHL's form thank-you screen with a toast.
- * Styles: oc-style components/_ghl-popup.scss and _toast.scss.
- *
- * Each page registers its popups (before or after this file loads):
- *
- *   <script>
- *     window.ocPopups = window.ocPopups || [];
- *     ocPopups.push({
- *       opener: '.js-wwd-open',             // your buttons/links (CSS selector)
- *       openerText: 'Contact Us',           // optional: also GHL nav links with this exact text
- *       trigger: '.oc-trigger-wwd',         // class you added to the hidden GHL "Open Popup" button
- *       toast: {                            // optional: omit to keep GHL's thank-you screen
- *         title: 'Thanks — we’ve got it.',
- *         body: 'Dana’s team will reach out by email or phone to find the right fit.'
- *       }
- *     });
- *   </script>
- *
- * In GHL, for each popup:
- *   - add a Button element with action "Open Popup", hide it on all devices, and give it
- *     a class (e.g. oc-trigger-wwd). Use the class, not GHL's #button-… id: the id is
- *     different on every page and changes if the button is re-added.
- *   - set the popup's "Show popup on" to None so only these buttons open it.
- */
 (function () {
   'use strict';
 
